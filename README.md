@@ -8,9 +8,9 @@ Entry for the [make.fun bounty](https://make.fun/bounty/u-hamsyh-funniest-error-
 
 ## The entry
 
-> Error ERR_PURPOSE_NOT_FOUND: you walked into this room for a reason, but the reason failed to load.
+> Error ERR_PURPOSE_NOT_FOUND: you walked into this room for a reason, but the reason failed to load; please try remembering again later.
 
-99 characters, 16 words, one sentence. Deadpan system voice: walking into a room and forgetting why is the most universal everyday bug there is — and the error code is the joke itself, your purpose failed to load.
+135 characters, 21 words, one sentence. Deadpan system voice: walking into a room and forgetting why is the most universal everyday bug there is — and the error code is the joke itself, your purpose failed to load. Second pass added the deadpan recovery instruction ("please try remembering again later"), the classic try-again-later trope aimed at human memory, so the punchline lands in two beats with the funniest words last.
 
 ## Run
 
